@@ -2,7 +2,7 @@
 # Waits for successful DNS resolution before initiating onboarding
 
 # Configuration
-$DnsName = "edr-weu.eu.endpoint.security.microsoft.com"
+$DnsName = "edr-neu.eu.endpoint.security.microsoft.com"
 $RetryInterval = 10
 $TimeoutSeconds = 300
 $OnboardingScript = Join-Path $PSScriptRoot "Onboard-NonPersistentMachine.ps1"
